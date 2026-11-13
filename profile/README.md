@@ -5,6 +5,8 @@
 
 <p align="center">
   <a href="https://source-robotics.com">Website</a> ·
+  <a href="https://docs.source-robotics.com"><b>Docs</b></a> ·
+  <a href="https://docs.source-robotics.com/develop/"><b>Develop</b></a> ·
   <a href="https://forum.source-robotics.com">Forum</a> ·
   <a href="https://discord.gg/prjUvjmGpZ">Discord</a> ·
   <a href="https://www.youtube.com/@source-robotics">YouTube</a> ·
@@ -20,6 +22,23 @@
 | **Robotic arms** | [**PAROL6**](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) — Open-source six-axis desktop robot arm |
 | **Motor drivers** | [**Spectral Micro**](https://github.com/Source-Robotics/Spectral-Micro-BLDC-controller) — Compact FOC brushless motor controller<br>[**STEPFOC**](https://github.com/Source-Robotics/STEPFOC-stepper-controller) — Closed-loop FOC controller for stepper motors |
 | **Electric grippers** | [**SSG-48**](https://github.com/Source-Robotics/SSG-48-adaptive-electric-gripper) — Adaptive electric gripper with force feedback<br>[**MSG**](https://github.com/Source-Robotics/MSG-compliant-AI-stepper-gripper) — Adjustable stepper-powered gripper with force feedback |
+
+## Documentation and development
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://docs.source-robotics.com">Documentation</a></h3>
+      The manuals of every product: building it, setting it up, operating it, and the command references.<br><br>
+      <a href="https://docs.source-robotics.com"><b>docs.source-robotics.com</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://docs.source-robotics.com/develop/">Develop</a></h3>
+      Everything to build on our products: ROS 2, Python libraries, simulation models, teleoperation, tools.<br><br>
+      <a href="https://docs.source-robotics.com/develop/"><b>docs.source-robotics.com/develop</b></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
