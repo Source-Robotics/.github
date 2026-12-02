@@ -19,7 +19,7 @@
 
 | Category | Projects |
 | :-- | :-- |
-| **Robotic arms** | [**PAROL6**](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) — Open-source six-axis desktop robot arm |
+| **Robotic arms** | [**PAROL6**](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) — Open-source six-axis desktop robot arm<br>[**RAFT**](https://github.com/Source-Robotics/RAFT-teleoperation-arm) (beta) — Haptic teleoperation arm: steer the robot and feel what it touches |
 | **Motor drivers** | [**Spectral Micro**](https://github.com/Source-Robotics/Spectral-Micro-BLDC-controller) — Compact FOC brushless motor controller<br>[**STEPFOC**](https://github.com/Source-Robotics/STEPFOC-stepper-controller) — Closed-loop FOC controller for stepper motors |
 | **Electric grippers** | [**SSG-48**](https://github.com/Source-Robotics/SSG-48-adaptive-electric-gripper) — Adaptive electric gripper with force feedback<br>[**MSG**](https://github.com/Source-Robotics/MSG-compliant-AI-stepper-gripper) — Adjustable stepper-powered gripper with force feedback |
 
